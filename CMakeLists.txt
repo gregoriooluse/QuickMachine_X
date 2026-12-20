@@ -15,7 +15,13 @@ option(QM_USE_QT "Enable Qt frontend" OFF)
 # Main library (core logic)
 add_library(qmx_core
     src/core/material.cpp
-    src/core/geometry.cpp
+    src/core/angle.cpp
+    src/core/point_vector.cpp
+    src/core/femm_point.cpp
+    src/core/femm_arc_line.cpp
+    src/core/femm_block.cpp
+    src/core/femm_circuit.cpp    
+ // src/core/geometry.cpp
     # Add more source files as they are ported
 )
 
