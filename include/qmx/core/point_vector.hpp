@@ -1,16 +1,3 @@
-// QuickMachine-X
-// Port of PointVector from original Quick Machine (Michael Janes / Dakota Power)
-// Licensed under GPL v3
-//
-// Status: Implemented
-// Notes:
-// - Stores x/y as double directly
-// - crossProduct available for future Angle comparison operators
-
-#pragma once
-
-#include "qmx/core/angle.hpp"
-
 namespace qmx {
 
 class PointVector {

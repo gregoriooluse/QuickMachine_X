@@ -1,12 +1,6 @@
 // QuickMachine-X
 // Port of Angle from original Quick Machine (Michael Janes / Dakota Power)
 // Licensed under GPL v3
-//
-// Status: Implemented (core)
-// Notes:
-// - Uses double instead of float
-// - Comparison operators (<, >) deferred until PointVector is available
-// - Normalizes to [0, 2π) on every assignment
 
 #pragma once
 
