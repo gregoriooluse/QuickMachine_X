@@ -1,7 +1,53 @@
-build
-*.0
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compiled objects and libraries
+*.o
+*.obj
 *.a
+*.lib
 *.so
+*.so.*
+*.dylib
 *.exe
+*.out
+*.app
+
+# Debug / IDE
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.ilk
+*.exp
+
+# Visual Studio / VS Code / JetBrains
+.vs/
 .vscode/
 .idea/
+*.user
+*.suo
+*.sln.docstates
+
+# Catch2 / dependency downloads (just in case)
+_deps/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*~
