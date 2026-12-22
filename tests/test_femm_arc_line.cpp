@@ -1,4 +1,5 @@
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/catch_approx.hpp>
 #include "qmx/core/femm_arc_line.hpp"
 
 TEST_CASE("FemmArcLine line detection", "[femm_arc_line]") {

@@ -27,4 +27,7 @@ target_link_libraries(qmx_tests
 
 include(CTest)
 include(Catch)
-catch_discover_tests(qmx_tests)
+catch_discover_tests(qmx_tests
+    WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}
+)
+

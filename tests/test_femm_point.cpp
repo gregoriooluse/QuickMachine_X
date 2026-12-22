@@ -1,4 +1,5 @@
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/catch_approx.hpp>
 #include "qmx/core/femm_point.hpp"
 
 TEST_CASE("FemmPoint construction and accessors", "[femm_point]") {

@@ -46,3 +46,8 @@ target_link_libraries(qmx_cli PRIVATE qmx_core)
 
 # Install rules (optional)
 install(TARGETS qmx_cli DESTINATION bin)
+
+if(QM_BUILD_TESTS)
+    enable_testing()
+    add_subdirectory(tests)
+endif()

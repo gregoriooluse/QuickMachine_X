@@ -1,2 +1,0 @@
-/usr/bin/ar qc libqmx_core.a CMakeFiles/qmx_core.dir/src/core/material.cpp.o CMakeFiles/qmx_core.dir/src/core/angle.cpp.o CMakeFiles/qmx_core.dir/src/core/point_vector.cpp.o CMakeFiles/qmx_core.dir/src/core/femm_point.cpp.o CMakeFiles/qmx_core.dir/src/core/femm_arc_line.cpp.o CMakeFiles/qmx_core.dir/src/core/femm_block.cpp.o CMakeFiles/qmx_core.dir/src/core/femm_circuit.cpp.o CMakeFiles/qmx_core.dir/src/core/geometry.cpp.o
-/usr/bin/ranlib libqmx_core.a

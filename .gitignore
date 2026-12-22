@@ -1,0 +1,7 @@
+build
+*.0
+*.a
+*.so
+*.exe
+.vscode/
+.idea/

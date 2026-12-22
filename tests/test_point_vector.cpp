@@ -1,4 +1,5 @@
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/catch_approx.hpp>
 #include "qmx/core/point_vector.hpp"
 
 TEST_CASE("PointVector magnitude and direction", "[point_vector]") {
