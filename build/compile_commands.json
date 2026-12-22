@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/material.cpp.o -c /workspaces/QuickMachine_X/src/core/material.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/material.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/material.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/angle.cpp.o -c /workspaces/QuickMachine_X/src/core/angle.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/angle.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/angle.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/point_vector.cpp.o -c /workspaces/QuickMachine_X/src/core/point_vector.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/point_vector.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/point_vector.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/femm_point.cpp.o -c /workspaces/QuickMachine_X/src/core/femm_point.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/femm_point.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/femm_point.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/femm_arc_line.cpp.o -c /workspaces/QuickMachine_X/src/core/femm_arc_line.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/femm_arc_line.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/femm_arc_line.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/femm_block.cpp.o -c /workspaces/QuickMachine_X/src/core/femm_block.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/femm_block.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/femm_block.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/femm_circuit.cpp.o -c /workspaces/QuickMachine_X/src/core/femm_circuit.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/femm_circuit.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/femm_circuit.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_core.dir/src/core/geometry.cpp.o -c /workspaces/QuickMachine_X/src/core/geometry.cpp",
+  "file": "/workspaces/QuickMachine_X/src/core/geometry.cpp",
+  "output": "CMakeFiles/qmx_core.dir/src/core/geometry.cpp.o"
+},
+{
+  "directory": "/workspaces/QuickMachine_X/build",
+  "command": "/usr/bin/c++  -I/workspaces/QuickMachine_X/include -I/workspaces/QuickMachine_X/src -std=c++17 -o CMakeFiles/qmx_cli.dir/src/main.cpp.o -c /workspaces/QuickMachine_X/src/main.cpp",
+  "file": "/workspaces/QuickMachine_X/src/main.cpp",
+  "output": "CMakeFiles/qmx_cli.dir/src/main.cpp.o"
+}
+]

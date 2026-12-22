@@ -1,0 +1,8 @@
+/workspaces/QuickMachine_X/build/CMakeFiles/qmx_core.dir
+/workspaces/QuickMachine_X/build/CMakeFiles/qmx_cli.dir
+/workspaces/QuickMachine_X/build/CMakeFiles/edit_cache.dir
+/workspaces/QuickMachine_X/build/CMakeFiles/rebuild_cache.dir
+/workspaces/QuickMachine_X/build/CMakeFiles/list_install_components.dir
+/workspaces/QuickMachine_X/build/CMakeFiles/install.dir
+/workspaces/QuickMachine_X/build/CMakeFiles/install/local.dir
+/workspaces/QuickMachine_X/build/CMakeFiles/install/strip.dir

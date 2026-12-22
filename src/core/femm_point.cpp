@@ -33,12 +33,17 @@ bool FemmPoint::movePoint(const PointVector& point) {
 
 PointVector FemmPoint::symmetricPoint(const Angle& center) const {
     PointVector sym = pointVector;
-    if (sym.direction() < center) {  // Note: < is currently deferred on Angle
-        // Temporary: use simple reflection until Angle operators are complete
-        Angle diff = sym.direction() - center;
+    Angle dir = sym.direction();
+
+    // Temporary implementation until Angle's < operator is added
+    double dirRad = dir.angleInRadians();
+    double centerRad = center.angleInRadians();
+
+    if (dirRad < centerRad) {
+        Angle diff = dir - center;
         sym = sym - (diff * 2.0);
     } else {
-        Angle diff = center - sym.direction();
+        Angle diff = center - dir;
         sym = sym + (diff * 2.0);
     }
     return sym;

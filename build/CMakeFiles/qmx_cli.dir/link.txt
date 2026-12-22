@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/qmx_cli.dir/src/main.cpp.o -o qmx_cli  libqmx_core.a 
